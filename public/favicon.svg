@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d9488"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="pill1" x1="18" y1="16" x2="46" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="pill2" x1="18" y1="16" x2="46" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f0fdfa"/>
+      <stop offset="100%" stop-color="#5eead4"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded square background -->
+  <rect width="64" height="64" rx="16" fill="url(#bg)"/>
+  <!-- Pill capsule rotated 45deg -->
+  <g transform="translate(32,32) rotate(-45) translate(-32,-32)">
+    <!-- Full capsule shape -->
+    <rect x="20" y="18" width="24" height="28" rx="12" fill="url(#pill1)" opacity="0.95"/>
+    <!-- Bottom half (colored) -->
+    <clipPath id="bottom">
+      <rect x="20" y="32" width="24" height="14" rx="0"/>
+    </clipPath>
+    <rect x="20" y="18" width="24" height="28" rx="12" fill="url(#pill2)" clip-path="url(#bottom)"/>
+    <!-- Divider line -->
+    <line x1="20" y1="32" x2="44" y2="32" stroke="#0d9488" stroke-width="1" opacity="0.4"/>
+    <!-- Shine highlight -->
+    <ellipse cx="28" cy="25" rx="3" ry="5" fill="white" opacity="0.4"/>
+  </g>
+  <!-- Small plus sign -->
+  <rect x="46" y="10" width="8" height="2" rx="1" fill="white" opacity="0.8"/>
+  <rect x="49" y="7" width="2" height="8" rx="1" fill="white" opacity="0.8"/>
+</svg>
